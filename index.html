@@ -8,42 +8,46 @@
 
     <header>
         <h1>I Seminario de Seguridad Ofensiva y Pentesting</h1>
-        <p>Organiza: Facultad de Ingenieria - Universidad Francisco de Paula Santander Seccional Ocaña</p>
+        <p><strong>Lugar:</strong> Auditorio de la Universidad Francisco de Paula Santander Seccional Ocaña</p>
+        <p><strong>Dirigido a:</strong> Estudiantes de Ingenieria de Sistemas, profesionales de TI y comunidad universitaria interesada en la ciberseguridad.</p>
     </header>
 
     <nav>
         <ul>
-            <li><a href="#objetivos">Objetivos del Evento</a></li>
-            <li><a href="#cronograma">Cronograma de Actividades</a></li>
-            <li><a href="#inscripcion">Formulario de Inscripcion</a></li>
+            <li><a href="#info-general">Informacion del Evento</a></li>
+            <li><a href="#agenda-actividades">Agenda y Cronograma</a></li>
+            <li><a href="#registro-asistentes">Registro de Participantes</a></li>
         </ul>
     </nav>
 
     <main>
-        <section id="objetivos">
+        <section id="info-general">
             <article>
-                <h2>Informacion General</h2>
-                <p>Este seminario busca capacitar a los estudiantes de Ingenieria de Sistemas en el uso de herramientas avanzadas para la deteccion de vulnerabilidades y el fortalecimiento de infraestructuras criticas.</p>
+                <h2>Descripcion General</h2>
+                <p>Este seminario busca capacitar a los asistentes en el uso de herramientas avanzadas para la deteccion de vulnerabilidades y el fortalecimiento de infraestructuras criticas de informacion.</p>
                 
-                <h3>Objetivos Principales</h3>
+                <h3>Temas Principales e Invitados</h3>
                 <ul>
-                    <li>Promover el uso etico de herramientas de pentesting.</li>
-                    <li>Analizar casos de estudio sobre ataques reales.</li>
-                    <li>Fomentar la cultura de la ciberseguridad en la region.</li>
+                    <li><strong>Pentesting Etico:</strong> Uso de herramientas en entornos controlados.</li>
+                    <li><strong>Sistemas SIEM:</strong> Monitoreo y deteccion predictiva de amenazas.</li>
+                    <li><strong>Invitado Especial:</strong> Expertos en seguridad informatica de la region y docentes investigadores.</li>
                 </ul>
 
-                <img src="imagen1.jpeg" alt="Logotipo oficial del seminario de seguridad">
+                <img src="imagen1.jpeg" alt="Logotipo oficial del seminario de seguridad" width="300">
             </article>
         </section>
 
-        <section id="cronograma">
-            <h2>Cronograma del Evento</h2>
+        <section id="agenda-actividades">
+            <h2>Agenda General del Evento</h2>
+            <p>A continuacion se detallan las actividades principales programadas para la jornada universitaria:</p>
+            
             <table border="1">
                 <thead>
                     <tr>
                         <th>Hora</th>
                         <th>Actividad</th>
-                        <th>Ponente</th>
+                        <th>Responsable</th>
+                        <th>Lugar</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -51,64 +55,72 @@
                         <td>08:00 AM</td>
                         <td>Apertura y Registro</td>
                         <td>Comite Organizador</td>
+                        <td>Entrada Auditorio</td>
                     </tr>
                     <tr>
                         <td>09:00 AM</td>
-                        <td>Introduccion a Kali Linux</td>
+                        <td>Fundamentos de Kali Linux</td>
                         <td>Samuel Martinez Bayona</td>
+                        <td>Laboratorio de Redes</td>
                     </tr>
                     <tr>
                         <td>10:30 AM</td>
-                        <td>Escaneo de Redes con Nmap</td>
+                        <td>Escaneo con Nmap y Metasploit</td>
                         <td>Ing. Angela Maria Guerrero</td>
+                        <td>Laboratorio de Redes</td>
                     </tr>
                     <tr>
                         <td>02:00 PM</td>
-                        <td>Analisis de Vulnerabilidades</td>
-                        <td>Ponente Invitado</td>
+                        <td>Taller de Innovacion en Seguridad</td>
+                        <td>Grupo de Investigacion</td>
+                        <td>Auditorio Principal</td>
                     </tr>
                     <tr>
                         <td>04:00 PM</td>
-                        <td>Cierre y Certificacion</td>
+                        <td>Clausura y Certificacion</td>
                         <td>Decanatura de Ingenieria</td>
+                        <td>Auditorio Principal</td>
                     </tr>
                 </tbody>
             </table>
             <br>
-            <img src="imagen2.jpeg" alt="Laboratorio de informatica donde se realizara el taller">
+            <img src="imagen2.jpeg" alt="Laboratorio de informatica donde se realizara el taller" width="300">
         </section>
 
-        <section id="inscripcion">
-            <h2>Inscripcion de Asistentes</h2>
+        <section id="registro-asistentes">
+            <h2>Formulario de Inscripcion</h2>
             <form action="#" method="POST">
                 <label for="nombre">Nombre Completo:</label><br>
                 <input type="text" id="nombre" name="nombre" required minlength="10"><br><br>
 
-                <label for="correo">Correo Electronico Institucional:</label><br>
+                <label for="correo">Correo Electronico:</label><br>
                 <input type="email" id="correo" name="correo" required><br><br>
 
-                <label for="codigo">Codigo Estudiantil:</label><br>
-                <input type="number" id="codigo" name="codigo" min="100000" max="999999" required><br><br>
+                <label for="programa">Programa Academico:</label><br>
+                <input type="text" id="programa" name="programa" required><br><br>
 
-                <label for="fecha">Fecha de Nacimiento:</label><br>
-                <input type="date" id="fecha" name="fecha"><br><br>
+                <label for="semestre">Semestre Actual:</label><br>
+                <input type="number" id="semestre" name="semestre" min="1" max="10" required><br><br>
 
-                <label for="telefono">Numero de Celular:</label><br>
-                <input type="tel" id="telefono" name="telefono" pattern="[0-9]{10}"><br><br>
+                <label for="tipo">Tipo de Participante (Estudiante/Ponente):</label><br>
+                <input type="text" id="tipo" name="tipo" placeholder="Ej: Estudiante" required><br><br>
 
-                <label for="password">Clave de Acceso al Portal:</label><br>
-                <input type="password" id="password" name="password" maxlength="8"><br><br>
+                <label for="comentarios">Comentarios Adicionales:</label><br>
+                <textarea id="comentarios" name="comentarios" rows="4" cols="40"></textarea><br><br>
 
-                <button type="submit">Registrarme al Evento</button>
+                <button type="submit">Enviar Inscripcion</button>
             </form>
         </section>
 
         <section>
-            <h2>Material de Apoyo Academico</h2>
-            <p>Puedes consultar este video tutorial sobre los fundamentos de ciberseguridad antes de asistir:</p>
-            <a href="https://www.youtube.com/watch?v=gzES0MuWqHE&t=306s" target="_blank">Ver video de introduccion en Youtube</a>
+            <h2>Ciencia y Tecnologia</h2>
+            <p>Como parte de nuestro compromiso con la investigacion, te invitamos a revisar los proyectos de innovacion de nuestra universidad:</p>
+            <a href="https://ufpso.edu.co/unidad_de_investigacion" target="_blank">Portal de Investigacion e Innovacion UFPSO</a>
             <br><br>
-            <img src="imagen3.jpeg" alt="Infografia sobre seguridad informatica">
+            <p>Tambien puedes consultar este material educativo externo:</p>
+            <a href="https://www.youtube.com/watch?v=gzES0MuWqHE" target="_blank">Ver video de introduccion en Youtube</a>
+            <br><br>
+            <img src="imagen3.jpeg" alt="Infografia sobre seguridad informatica" width="300">
         </section>
     </main>
 
@@ -119,7 +131,7 @@
             <li><a href="https://ufpso.edu.co" target="_blank">Portal UFPSO</a></li>
         </ul>
         <h3>Video Destacado</h3>
-		<iframe width="560" height="315" src="https://www.youtube.com/embed/mEmkkh14WnA?si=nIeK34vNA3LtD62t" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/mEmkkh14WnA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
     </aside>
 
     <footer>
